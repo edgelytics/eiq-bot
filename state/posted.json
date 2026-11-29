@@ -23,7 +23,8 @@
     "NBA-401909317": "2026-11-24",
     "NBA-401909320": "2026-11-25",
     "NBA-401909325": "2026-11-25",
-    "CFB-401862840": "2026-11-26"
+    "CFB-401862840": "2026-11-26",
+    "NFL-401873093": "2026-11-28"
   },
   "posts": [
     {
@@ -504,6 +505,24 @@
       "audio": "Burn This Shit Down \u2014 Travis Scott",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "primetime",
+      "game": "NFL-401873093",
+      "hook": "Patriots need 63% to break even",
+      "kind": "game",
+      "topic": null,
+      "format": "math",
+      "writer": "ai",
+      "vo": "Patriots at minus one seventy-one need to win sixty-three percent. New England flipped from plus one fourteen to minus one seventy-one. Chargers at plus one forty-four imply forty-one percent. Add them up: one-oh-four percent. That extra four is the book's cut. ESPN's model has one-and-nine Los Angeles at fifty-six percent tomorrow. Is minus one seventy-one worth it without A.J. Brown?",
+      "voice": "am_onyx",
+      "theme": "clean",
+      "media_id": "17902112292393967",
+      "permalink": "https://www.instagram.com/reel/DgTpy-xjxhh/",
+      "audio": "Burn This Shit Down \u2014 Travis Scott",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -607,7 +626,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-11-27"
+    "last_ok": "2026-11-28"
   },
   "lines": {
     "NBA-401909325": [
@@ -628,6 +647,12 @@
       {
         "t": "2026-11-27T01:10+00:00",
         "home_spread": 0.25
+      }
+    ],
+    "NFL-401873093": [
+      {
+        "t": "2026-11-29T01:11+00:00",
+        "home_spread": 3.0
       }
     ]
   }
