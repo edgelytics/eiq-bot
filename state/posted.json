@@ -24,7 +24,8 @@
     "NBA-401909320": "2026-11-25",
     "NBA-401909325": "2026-11-25",
     "CFB-401862840": "2026-11-26",
-    "NFL-401873093": "2026-11-28"
+    "NFL-401873093": "2026-11-28",
+    "NFL-401873086": "2026-11-29"
   },
   "posts": [
     {
@@ -523,6 +524,24 @@
       "audio": "Burn This Shit Down \u2014 Travis Scott",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "primetime",
+      "game": "NFL-401873086",
+      "hook": "QB Out, Browns Up 4 Points",
+      "kind": "game",
+      "topic": null,
+      "format": "report",
+      "writer": "ai",
+      "vo": "Browns are without Dillon Gabriel, yet laying four more points. ESPN's Week 12 takeaways just dropped. Sunday's results are everywhere. This Browns number isn't. Opened minus two and a half, now minus six and a half. Past three, past six. Minus two seventy-one needs seventy-three percent. ESPN's model says sixty-seven. That's the gap. Browns minus six and a half without Gabriel. Smart price or suc",
+      "voice": "af_heart",
+      "theme": "gold",
+      "media_id": "17969425752217110",
+      "permalink": "https://www.instagram.com/reel/DgWOl4aEnoU/",
+      "audio": "Burn This Shit Down \u2014 Travis Scott",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -626,7 +645,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-11-28"
+    "last_ok": "2026-11-29"
   },
   "lines": {
     "NBA-401909325": [
@@ -653,6 +672,12 @@
       {
         "t": "2026-11-29T01:11+00:00",
         "home_spread": 3.0
+      }
+    ],
+    "NFL-401873086": [
+      {
+        "t": "2026-11-30T01:11+00:00",
+        "home_spread": -6.5
       }
     ]
   }
