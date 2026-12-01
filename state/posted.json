@@ -542,6 +542,24 @@
       "audio": "Burn This Shit Down \u2014 Travis Scott",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "primetime",
+      "game": "explainer-arb",
+      "hook": "WIN NO MATTER WHAT?",
+      "kind": "explainer",
+      "topic": "arb",
+      "format": null,
+      "writer": null,
+      "vo": "This is the only bet where you win no matter who wins. It's called arbitrage. One book has Team A at plus one-ten. Another has Team B at plus one-oh-five. Convert both to implied probability: forty-seven point six, and forty-eight point eight percent. Together, under one hundred. Split a thousand dollars in that same ratio. Four ninety-four on A, five-oh-six on B. Either side pays about ten thirty",
+      "voice": "am_michael",
+      "theme": "eiq",
+      "media_id": "17976559500169676",
+      "permalink": "https://www.instagram.com/reel/DgYzY5mlHJj/",
+      "audio": "Luxury \u2014 Cheema Y, Gur Sidhu",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -645,7 +663,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-11-29"
+    "last_ok": "2026-11-30"
   },
   "lines": {
     "NBA-401909325": [
