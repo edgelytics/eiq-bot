@@ -26,7 +26,8 @@
     "CFB-401862840": "2026-11-26",
     "NFL-401873093": "2026-11-28",
     "NFL-401873086": "2026-11-29",
-    "NBA-401910074": "2026-12-01"
+    "NBA-401910074": "2026-12-01",
+    "NFL-401873096": "2026-12-02"
   },
   "posts": [
     {
@@ -579,6 +580,24 @@
       "audio": "Luxury \u2014 Cheema Y, Gur Sidhu",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "primetime",
+      "game": "NFL-401873096",
+      "hook": "Chiefs Shouldn't Be Favorites Here",
+      "kind": "game",
+      "topic": null,
+      "format": "take",
+      "writer": "ai",
+      "vo": "The Chiefs shouldn't be favorites at SoFi tomorrow night. Rams opened minus three and a half. Now they're plus one and a half. Five points of swing. Kansas City at minus one twenty-one implies about fifty-five percent. ESPN's model gives them forty-six. KC is also missing guard Trey Smith and tackle Jaylon Moore. Disagree? Tell me why Kansas City deserves this price.",
+      "voice": "af_bella",
+      "theme": "heat",
+      "media_id": "18133803436761981",
+      "permalink": "https://www.instagram.com/reel/Dgd8-XmCX_g/",
+      "audio": "OUT OF MY MIND \u2014 Kanye West, Ye",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -682,7 +701,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-01"
+    "last_ok": "2026-12-02"
   },
   "lines": {
     "NFL-401873093": [
@@ -701,6 +720,12 @@
       {
         "t": "2026-12-02T01:10+00:00",
         "home_spread": -2.5
+      }
+    ],
+    "NFL-401873096": [
+      {
+        "t": "2026-12-03T01:10+00:00",
+        "home_spread": 1.5
       }
     ]
   }
