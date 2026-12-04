@@ -598,6 +598,24 @@
       "audio": "OUT OF MY MIND \u2014 Kanye West, Ye",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "primetime",
+      "game": "explainer-lineshop",
+      "hook": "STOP USING ONE BOOK",
+      "kind": "explainer",
+      "topic": "lineshop",
+      "format": null,
+      "writer": null,
+      "vo": "Betting at one sportsbook is like buying gas at the first station you see. Same game, four books. One hangs minus seven and a half, another just minus seven. That half point decides more bets than you'd think. Step one: have accounts at three or more books. Step two: before every bet, check them all. Best number first, then best price. At minus one-ten you need to win fifty-two point four percent ",
+      "voice": "am_fenrir",
+      "theme": "clean",
+      "media_id": "18290463820289633",
+      "permalink": "https://www.instagram.com/reel/DgghxL8jrrT/",
+      "audio": "Huss Huss Huss \u2014 MKLEKO",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -701,7 +719,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-02"
+    "last_ok": "2026-12-03"
   },
   "lines": {
     "NFL-401873093": [
