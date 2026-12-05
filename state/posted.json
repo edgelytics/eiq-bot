@@ -27,7 +27,8 @@
     "NFL-401873093": "2026-11-28",
     "NFL-401873086": "2026-11-29",
     "NBA-401910074": "2026-12-01",
-    "NFL-401873096": "2026-12-02"
+    "NFL-401873096": "2026-12-02",
+    "CFB-401869533": "2026-12-04"
   },
   "posts": [
     {
@@ -616,6 +617,24 @@
       "audio": "Huss Huss Huss \u2014 MKLEKO",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "primetime",
+      "game": "CFB-401869533",
+      "hook": "12-0 IS NOT A BET",
+      "kind": "game",
+      "topic": null,
+      "format": "trap",
+      "writer": "ai",
+      "vo": "Utah's twelve-and-oh record isn't a reason to bet them. Texas Tech at Utah tonight. Utah's minus one and a half, down a full point from the open. Minus one-fifteen implies fifty-three and a half percent. ESPN's model says fifty-three point eight. No discount for the record. BetMGM has Utah minus one, so a one-point win pushes. Other books have minus one and a half. Unbeaten Utah, or Texas Tech get",
+      "voice": "am_onyx",
+      "theme": "gold",
+      "media_id": "17914728978309565",
+      "permalink": "https://www.instagram.com/reel/DgjGkXdkQh1/",
+      "audio": "Sky \u2014 Playboi Carti",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -719,15 +738,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-03"
+    "last_ok": "2026-12-04"
   },
   "lines": {
-    "NFL-401873093": [
-      {
-        "t": "2026-11-29T01:11+00:00",
-        "home_spread": 3.0
-      }
-    ],
     "NFL-401873086": [
       {
         "t": "2026-11-30T01:11+00:00",
@@ -744,6 +757,12 @@
       {
         "t": "2026-12-03T01:10+00:00",
         "home_spread": 1.5
+      }
+    ],
+    "CFB-401869533": [
+      {
+        "t": "2026-12-05T01:10+00:00",
+        "home_spread": -1.5
       }
     ]
   }
