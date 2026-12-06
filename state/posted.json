@@ -28,7 +28,8 @@
     "NFL-401873086": "2026-11-29",
     "NBA-401910074": "2026-12-01",
     "NFL-401873096": "2026-12-02",
-    "CFB-401869533": "2026-12-04"
+    "CFB-401869533": "2026-12-04",
+    "CFB-401869532": "2026-12-05"
   },
   "posts": [
     {
@@ -635,6 +636,24 @@
       "audio": "Sky \u2014 Playboi Carti",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "primetime",
+      "game": "CFB-401869532",
+      "hook": "You need 67% on UTSA",
+      "kind": "game",
+      "topic": null,
+      "format": "math",
+      "writer": "ai",
+      "vo": "You need sixty-seven percent just to break even on UTSA. UTSA opened at minus two-seventy. Now minus two-oh-five. North Texas, plus one-seventy, implies thirty-seven percent. ESPN's model has UTSA at forty-eight percent. The price says sixty-seven. Both prices add up to one-oh-four percent. That extra four is the book's cut. Is UTSA at minus two-oh-five worth it? Argue below.",
+      "voice": "af_heart",
+      "theme": "eiq",
+      "media_id": "18090633548708675",
+      "permalink": "https://www.instagram.com/reel/DglrXHsFFUU/",
+      "audio": "A Dark Knight \u2014 Hans Zimmer, James Newton Howard",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -738,15 +757,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-04"
+    "last_ok": "2026-12-05"
   },
   "lines": {
-    "NFL-401873086": [
-      {
-        "t": "2026-11-30T01:11+00:00",
-        "home_spread": -6.5
-      }
-    ],
     "NBA-401910074": [
       {
         "t": "2026-12-02T01:10+00:00",
@@ -763,6 +776,12 @@
       {
         "t": "2026-12-05T01:10+00:00",
         "home_spread": -1.5
+      }
+    ],
+    "CFB-401869532": [
+      {
+        "t": "2026-12-06T01:11+00:00",
+        "home_spread": -4.5
       }
     ]
   }
