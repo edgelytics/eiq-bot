@@ -654,6 +654,24 @@
       "audio": "A Dark Knight \u2014 Hans Zimmer, James Newton Howard",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "primetime",
+      "game": "explainer-clv",
+      "hook": "BEAT THE CLOSE",
+      "kind": "explainer",
+      "topic": "clv",
+      "format": null,
+      "writer": null,
+      "vo": "The best sign you're a sharp bettor isn't winning. It's beating the closing line. Say you bet a team at minus three. By kickoff the line closes at minus four and a half. You got a better number than the market's final price. That's closing line value. The closing line has the most information baked in. Beating it consistently is the best predictor of long-term profit. How to get it: bet before the",
+      "voice": "am_michael",
+      "theme": "neon",
+      "media_id": "18146107300627016",
+      "permalink": "https://www.instagram.com/reel/DgoQJ3QiT4U/",
+      "audio": "B\u2019s On The Table \u2014 Drake, 21 Savage",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -757,7 +775,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-05"
+    "last_ok": "2026-12-06"
   },
   "lines": {
     "NBA-401910074": [
