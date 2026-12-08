@@ -29,7 +29,8 @@
     "NBA-401910074": "2026-12-01",
     "NFL-401873096": "2026-12-02",
     "CFB-401869533": "2026-12-04",
-    "CFB-401869532": "2026-12-05"
+    "CFB-401869532": "2026-12-05",
+    "NFL-401873108": "2026-12-07"
   },
   "posts": [
     {
@@ -672,6 +673,24 @@
       "audio": "B\u2019s On The Table \u2014 Drake, 21 Savage",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "primetime",
+      "game": "NFL-401873108",
+      "hook": "Market 73%. ESPN 59%.",
+      "kind": "game",
+      "topic": null,
+      "format": "report",
+      "writer": "ai",
+      "vo": "Seahawks are priced like a seventy-three percent favorite. ESPN says fifty-nine. ESPN's latest on this game? Tunnel arrivals. Outfits, not injury news. Still, Seattle opened minus four and a half. Now minus six. Moneyline went minus two-twenty-five to minus two-sixty-five. Minus two-sixty-five implies seventy-three percent. ESPN's model says fifty-nine. That's the gap. Is Seattle's move smart or j",
+      "voice": "am_puck",
+      "theme": "heat",
+      "media_id": "17942358690400172",
+      "permalink": "https://www.instagram.com/reel/Dgq0867DMs3/",
+      "audio": "War Hero \u2014 Don Toliver",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -775,21 +794,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-06"
+    "last_ok": "2026-12-07"
   },
   "lines": {
-    "NBA-401910074": [
-      {
-        "t": "2026-12-02T01:10+00:00",
-        "home_spread": -2.5
-      }
-    ],
-    "NFL-401873096": [
-      {
-        "t": "2026-12-03T01:10+00:00",
-        "home_spread": 1.5
-      }
-    ],
     "CFB-401869533": [
       {
         "t": "2026-12-05T01:10+00:00",
@@ -800,6 +807,12 @@
       {
         "t": "2026-12-06T01:11+00:00",
         "home_spread": -4.5
+      }
+    ],
+    "NFL-401873108": [
+      {
+        "t": "2026-12-08T01:10+00:00",
+        "home_spread": -5.5
       }
     ]
   }
