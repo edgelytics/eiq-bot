@@ -30,7 +30,8 @@
     "NFL-401873096": "2026-12-02",
     "CFB-401869533": "2026-12-04",
     "CFB-401869532": "2026-12-05",
-    "NFL-401873108": "2026-12-07"
+    "NFL-401873108": "2026-12-07",
+    "NBA-401937080": "2026-12-08"
   },
   "posts": [
     {
@@ -691,6 +692,24 @@
       "audio": "War Hero \u2014 Don Toliver",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "primetime",
+      "game": "NBA-401937080",
+      "hook": "JEROME = TWO POINTS?",
+      "kind": "game",
+      "topic": null,
+      "format": "injury",
+      "writer": "ai",
+      "vo": "Ty Jerome's hamstring just cost Memphis two points. ESPN says their leading scorer, twenty-one point nine a game, is out. Spurs opened minus seven and a half. Now nine and a half. Grant, Pippen and Boozer are out too, and San Antonio's missing three. Minus four-ten is eighty percent. ESPN's model says seventy-four. Too many points without Jerome? Comment and follow.",
+      "voice": "af_bella",
+      "theme": "clean",
+      "media_id": "18112884686366210",
+      "permalink": "https://www.instagram.com/reel/DgtZxqaFGvC/",
+      "audio": "VOGUE (feat. Tame Impala & FKA Twigs) \u2014 Don Toliver",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -794,7 +813,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-07"
+    "last_ok": "2026-12-08"
   },
   "lines": {
     "CFB-401869533": [
@@ -813,6 +832,12 @@
       {
         "t": "2026-12-08T01:10+00:00",
         "home_spread": -5.5
+      }
+    ],
+    "NBA-401937080": [
+      {
+        "t": "2026-12-09T01:10+00:00",
+        "home_spread": 9.5
       }
     ]
   }
