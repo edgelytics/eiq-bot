@@ -710,6 +710,24 @@
       "audio": "VOGUE (feat. Tame Impala & FKA Twigs) \u2014 Don Toliver",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "primetime",
+      "game": "explainer-readodds",
+      "hook": "WHAT +150 MEANS",
+      "kind": "explainer",
+      "topic": "readodds",
+      "format": null,
+      "writer": null,
+      "vo": "Plus one-fifty, minus one-fifty. Here's what those numbers actually mean. Plus one-fifty: bet a hundred to win one-fifty. Minus one-fifty: bet one-fifty to win a hundred. Plus is the underdog, minus is the favorite. Every price is really a probability. Plus one-fifty implies forty percent. Minus one-fifty implies sixty. You only have an edge when you think the real chance is higher than the price ",
+      "voice": "am_fenrir",
+      "theme": "gold",
+      "media_id": "18030102791865736",
+      "permalink": "https://www.instagram.com/reel/Dgv-iy8Kf1M/",
+      "audio": "VOGUE (feat. Tame Impala & FKA Twigs) \u2014 Don Toliver",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -813,7 +831,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-08"
+    "last_ok": "2026-12-09"
   },
   "lines": {
     "CFB-401869533": [
