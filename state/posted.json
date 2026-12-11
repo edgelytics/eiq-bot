@@ -31,7 +31,8 @@
     "CFB-401869533": "2026-12-04",
     "CFB-401869532": "2026-12-05",
     "NFL-401873108": "2026-12-07",
-    "NBA-401937080": "2026-12-08"
+    "NBA-401937080": "2026-12-08",
+    "NFL-401873109": "2026-12-10"
   },
   "posts": [
     {
@@ -728,6 +729,24 @@
       "audio": "VOGUE (feat. Tame Impala & FKA Twigs) \u2014 Don Toliver",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "primetime",
+      "game": "NFL-401873109",
+      "hook": "MINNESOTA -4.5 IS A TRAP",
+      "kind": "game",
+      "topic": null,
+      "format": "take",
+      "writer": "ai",
+      "vo": "Minnesota minus four and a half is the trap tonight. Patriots opened minus four and a half. Now plus four and a half. Nine-point swing. Both quarterbacks are out. Total's thirty-nine and a half. Four and a half points is a big hurdle. BetRivers has Patriots plus five. FanDuel pays even money at four and a half. Disagree? Tell me why Minnesota covers. Follow for more.",
+      "voice": "am_onyx",
+      "theme": "eiq",
+      "media_id": "17971949487226366",
+      "permalink": "https://www.instagram.com/reel/DgyjVjZRRKS/",
+      "audio": "Living in the Dark \u2014 Myuu",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -831,21 +850,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-09"
+    "last_ok": "2026-12-10"
   },
   "lines": {
-    "CFB-401869533": [
-      {
-        "t": "2026-12-05T01:10+00:00",
-        "home_spread": -1.5
-      }
-    ],
-    "CFB-401869532": [
-      {
-        "t": "2026-12-06T01:11+00:00",
-        "home_spread": -4.5
-      }
-    ],
     "NFL-401873108": [
       {
         "t": "2026-12-08T01:10+00:00",
@@ -856,6 +863,12 @@
       {
         "t": "2026-12-09T01:10+00:00",
         "home_spread": 9.5
+      }
+    ],
+    "NFL-401873109": [
+      {
+        "t": "2026-12-11T01:12+00:00",
+        "home_spread": 4.5
       }
     ]
   }
