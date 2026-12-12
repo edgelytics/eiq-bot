@@ -32,7 +32,8 @@
     "CFB-401869532": "2026-12-05",
     "NFL-401873108": "2026-12-07",
     "NBA-401937080": "2026-12-08",
-    "NFL-401873109": "2026-12-10"
+    "NFL-401873109": "2026-12-10",
+    "NFL-401873122": "2026-12-11"
   },
   "posts": [
     {
@@ -747,6 +748,24 @@
       "audio": "Living in the Dark \u2014 Myuu",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "primetime",
+      "game": "NFL-401873122",
+      "hook": "BUFFALO IS THE PRETTY BET",
+      "kind": "game",
+      "topic": null,
+      "format": "trap",
+      "writer": "ai",
+      "vo": "Buffalo is the pretty bet Sunday night, and pretty costs extra. Ten-two Bills at seven-five Green Bay. Buffalo's minus two and a half. Packers opened minus one and a half. Now plus two and a half. Minus one-forty-four on Buffalo is fifty-nine percent. ESPN says fifty-nine point eight. That's full price. Bills minus two and a half, or Packers plus the hook? Comment below.",
+      "voice": "af_heart",
+      "theme": "neon",
+      "media_id": "18208608397326658",
+      "permalink": "https://www.instagram.com/reel/Dg1IIVbhon4/",
+      "audio": "Living in the Dark \u2014 Myuu",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -850,7 +869,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-10"
+    "last_ok": "2026-12-11"
   },
   "lines": {
     "NFL-401873108": [
@@ -869,6 +888,12 @@
       {
         "t": "2026-12-11T01:12+00:00",
         "home_spread": 4.5
+      }
+    ],
+    "NFL-401873122": [
+      {
+        "t": "2026-12-12T01:10+00:00",
+        "home_spread": 2.5
       }
     ]
   }
