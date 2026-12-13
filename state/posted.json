@@ -766,6 +766,24 @@
       "audio": "Living in the Dark \u2014 Myuu",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "primetime",
+      "game": "explainer-vig",
+      "hook": "WHY BOTH SIDES ARE -110",
+      "kind": "explainer",
+      "topic": "vig",
+      "format": null,
+      "writer": null,
+      "vo": "Why do both sides cost minus one-ten? Because the book takes a cut. Minus one-ten on both sides means each side implies fifty-two point four percent. Add them up: one oh four point eight. That extra is the book's cut, about four and a half percent. So at minus one-ten, you have to win fifty-two point four percent of your bets just to break even. The fix: shop for minus one-oh-five or better. Lower",
+      "voice": "am_michael",
+      "theme": "heat",
+      "media_id": "18392352718234583",
+      "permalink": "https://www.instagram.com/reel/Dg3s7kLA1pm/",
+      "audio": "$100,000,000 \u2014 Don Toliver",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -869,7 +887,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-11"
+    "last_ok": "2026-12-12"
   },
   "lines": {
     "NFL-401873108": [
