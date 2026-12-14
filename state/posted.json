@@ -33,7 +33,8 @@
     "NFL-401873108": "2026-12-07",
     "NBA-401937080": "2026-12-08",
     "NFL-401873109": "2026-12-10",
-    "NFL-401873122": "2026-12-11"
+    "NFL-401873122": "2026-12-11",
+    "CFB-401874412": "2026-12-13"
   },
   "posts": [
     {
@@ -784,6 +785,24 @@
       "audio": "$100,000,000 \u2014 Don Toliver",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "primetime",
+      "game": "CFB-401874412",
+      "hook": "BREAK EVEN ON LOUISIANA: 57%",
+      "kind": "game",
+      "topic": null,
+      "format": "math",
+      "writer": "ai",
+      "vo": "Louisiana at minus one thirty-five needs to win fifty-seven percent. Bet one thirty-five to win a hundred. ESPN's model says fifty-two point four. You're paying for a five-point gap. Jax State opened favored. Now they're plus two and a half. Both sides together add up to a hundred and four percent. That extra four is the book's cut. Is Louisiana worth minus one thirty-five? Comment your side.",
+      "voice": "am_puck",
+      "theme": "clean",
+      "media_id": "17983854573138619",
+      "permalink": "https://www.instagram.com/reel/Dg6RuQXzEFX/",
+      "audio": "Living in the Dark \u2014 Myuu",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -887,21 +906,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-12"
+    "last_ok": "2026-12-13"
   },
   "lines": {
-    "NFL-401873108": [
-      {
-        "t": "2026-12-08T01:10+00:00",
-        "home_spread": -5.5
-      }
-    ],
-    "NBA-401937080": [
-      {
-        "t": "2026-12-09T01:10+00:00",
-        "home_spread": 9.5
-      }
-    ],
     "NFL-401873109": [
       {
         "t": "2026-12-11T01:12+00:00",
@@ -911,6 +918,12 @@
     "NFL-401873122": [
       {
         "t": "2026-12-12T01:10+00:00",
+        "home_spread": 2.5
+      }
+    ],
+    "CFB-401874412": [
+      {
+        "t": "2026-12-14T01:10+00:00",
         "home_spread": 2.5
       }
     ]
