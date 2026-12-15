@@ -34,7 +34,8 @@
     "NBA-401937080": "2026-12-08",
     "NFL-401873109": "2026-12-10",
     "NFL-401873122": "2026-12-11",
-    "CFB-401874412": "2026-12-13"
+    "CFB-401874412": "2026-12-13",
+    "NFL-401873123": "2026-12-14"
   },
   "posts": [
     {
@@ -803,6 +804,24 @@
       "audio": "Living in the Dark \u2014 Myuu",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "primetime",
+      "game": "NFL-401873123",
+      "hook": "THE TOTAL FELL SEVEN POINTS",
+      "kind": "game",
+      "topic": null,
+      "format": "report",
+      "writer": "ai",
+      "vo": "Forget the Jaguars' spread. The total dropped seven points. ESPN's Brooke Pryor says Patrick Graham is energizing Pittsburgh's defense. Opened forty-four and a half. Now thirty-seven and a half. Drew Allar is out at quarterback. Minus five and a half on that total implies twenty-one to sixteen. Minus two fifty-six needs seventy-two percent. ESPN says sixty-seven. Steelers plus five and a half: sma",
+      "voice": "af_bella",
+      "theme": "gold",
+      "media_id": "17927572455221908",
+      "permalink": "https://www.instagram.com/reel/Dg82hDWyy5F/",
+      "audio": "Living in the Dark \u2014 Myuu",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -906,7 +925,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-13"
+    "last_ok": "2026-12-14"
   },
   "lines": {
     "NFL-401873109": [
@@ -925,6 +944,12 @@
       {
         "t": "2026-12-14T01:10+00:00",
         "home_spread": 2.5
+      }
+    ],
+    "NFL-401873123": [
+      {
+        "t": "2026-12-15T01:10+00:00",
+        "home_spread": -5.5
       }
     ]
   }
