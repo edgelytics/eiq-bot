@@ -822,6 +822,24 @@
       "audio": "Living in the Dark \u2014 Myuu",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "primetime",
+      "game": "explainer-keynums",
+      "hook": "NOT ALL HALF POINTS",
+      "kind": "explainer",
+      "topic": "keynums",
+      "format": null,
+      "writer": null,
+      "vo": "Not every half point is equal in the NFL. Here's why. Football scores come in threes and sevens, so more NFL games land on a three point margin than any other. Seven is next. That's why minus two and a half and minus three and a half are worlds apart. One wins on a three point game, the other loses. If you can get to the right side of three or seven, it's often worth paying a little extra juice. E",
+      "voice": "am_fenrir",
+      "theme": "eiq",
+      "media_id": "18103339637118354",
+      "permalink": "https://www.instagram.com/reel/Dg_baD3N0UF/",
+      "audio": "TSELUY FUNK \u2014 Yunmaho, MC MN, Mc Elodie, Storys Funk",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -925,7 +943,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-14"
+    "last_ok": "2026-12-15"
   },
   "lines": {
     "NFL-401873109": [
