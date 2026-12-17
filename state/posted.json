@@ -35,7 +35,8 @@
     "NFL-401873109": "2026-12-10",
     "NFL-401873122": "2026-12-11",
     "CFB-401874412": "2026-12-13",
-    "NFL-401873123": "2026-12-14"
+    "NFL-401873123": "2026-12-14",
+    "NBA-401910129": "2026-12-16"
   },
   "posts": [
     {
@@ -840,6 +841,24 @@
       "audio": "TSELUY FUNK \u2014 Yunmaho, MC MN, Mc Elodie, Storys Funk",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "primetime",
+      "game": "NBA-401910129",
+      "hook": "EDWARDS OUT, LUKA IN: 4 POINTS",
+      "kind": "game",
+      "topic": null,
+      "format": "injury",
+      "writer": "ai",
+      "vo": "Anthony Edwards is out. Minnesota's line swung four points. ESPN reports Luka Doncic is available tonight. Edwards is out. Minnesota opened minus two and a half. Now plus one and a half. BetMGM has Minnesota minus one and a half. DraftKings, plus one and a half. ESPN's model gives Minnesota seventy percent. Someone's wrong. Is Edwards worth four points, or did the market overreact?",
+      "voice": "am_onyx",
+      "theme": "neon",
+      "media_id": "18153678634536276",
+      "permalink": "https://www.instagram.com/reel/DhCAKfHNKms/",
+      "audio": "GIVE IT ALL \u2014 BigXthaPlug",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -943,21 +962,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-15"
+    "last_ok": "2026-12-16"
   },
   "lines": {
-    "NFL-401873109": [
-      {
-        "t": "2026-12-11T01:12+00:00",
-        "home_spread": 4.5
-      }
-    ],
-    "NFL-401873122": [
-      {
-        "t": "2026-12-12T01:10+00:00",
-        "home_spread": 2.5
-      }
-    ],
     "CFB-401874412": [
       {
         "t": "2026-12-14T01:10+00:00",
@@ -968,6 +975,12 @@
       {
         "t": "2026-12-15T01:10+00:00",
         "home_spread": -5.5
+      }
+    ],
+    "NBA-401910129": [
+      {
+        "t": "2026-12-17T01:10+00:00",
+        "home_spread": 0.5
       }
     ]
   }
