@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:30:38+00:00",
+ "updated": "2026-12-18T17:10:40+00:00",
  "account": {
   "username": "edgelytics.iq",
   "followers_count": 5,
@@ -1336,5 +1336,5 @@
    "audio_type": "MUSIC"
   }
  ],
- "error": null
+ "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
 }
