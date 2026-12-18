@@ -36,7 +36,8 @@
     "NFL-401873122": "2026-12-11",
     "CFB-401874412": "2026-12-13",
     "NFL-401873123": "2026-12-14",
-    "NBA-401910129": "2026-12-16"
+    "NBA-401910129": "2026-12-16",
+    "CFB-401874405": "2026-12-17"
   },
   "posts": [
     {
@@ -859,6 +860,24 @@
       "audio": "GIVE IT ALL \u2014 BigXthaPlug",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "primetime",
+      "game": "CFB-401874405",
+      "hook": "UConn shouldn't be favored",
+      "kind": "game",
+      "topic": null,
+      "format": "take",
+      "writer": "ai",
+      "vo": "UConn being favored at Florida Atlantic makes no sense. FAU is eight and four, at home. UConn is seven and five. This opened UConn minus three. Now it's minus one and a half. UConn at minus one twenty-five needs fifty-six percent. ESPN's model says forty-three. BetMGM and BetRivers have FAU plus two. Disagree? Tell me why UConn deserves it in the comments.",
+      "voice": "af_heart",
+      "theme": "heat",
+      "media_id": "17961529011327629",
+      "permalink": "https://www.instagram.com/reel/DhEk5vXhB34/",
+      "audio": "GIVE IT ALL \u2014 BigXthaPlug",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -962,7 +981,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-16"
+    "last_ok": "2026-12-17"
   },
   "lines": {
     "CFB-401874412": [
@@ -981,6 +1000,12 @@
       {
         "t": "2026-12-17T01:10+00:00",
         "home_spread": 0.5
+      }
+    ],
+    "CFB-401874405": [
+      {
+        "t": "2026-12-18T01:11+00:00",
+        "home_spread": 1.75
       }
     ]
   }
