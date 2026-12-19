@@ -878,6 +878,24 @@
       "audio": "GIVE IT ALL \u2014 BigXthaPlug",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "primetime",
+      "game": "explainer-arb",
+      "hook": "PROFIT EITHER WAY?",
+      "kind": "explainer",
+      "topic": "arb",
+      "format": null,
+      "writer": null,
+      "vo": "Two sportsbooks can disagree so much you profit no matter who wins. Here's arbitrage in sixty seconds. One book has Team A at plus one-ten. Another has Team B at plus one-oh-five. Convert both to implied probability: forty-seven point six, and forty-eight point eight percent. Together, under one hundred. Split a thousand dollars in that same ratio. Four ninety-four on A, five-oh-six on B. Either s",
+      "voice": "am_michael",
+      "theme": "clean",
+      "media_id": "18116487134237361",
+      "permalink": "https://www.instagram.com/reel/DhHJsibScyf/",
+      "audio": "GIVE IT ALL \u2014 BigXthaPlug",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -981,7 +999,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-17"
+    "last_ok": "2026-12-18"
   },
   "lines": {
     "CFB-401874412": [
