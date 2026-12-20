@@ -37,7 +37,8 @@
     "CFB-401874412": "2026-12-13",
     "NFL-401873123": "2026-12-14",
     "NBA-401910129": "2026-12-16",
-    "CFB-401874405": "2026-12-17"
+    "CFB-401874405": "2026-12-17",
+    "NFL-401873126": "2026-12-19"
   },
   "posts": [
     {
@@ -896,6 +897,24 @@
       "audio": "GIVE IT ALL \u2014 BigXthaPlug",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "primetime",
+      "game": "NFL-401873126",
+      "hook": "BILLS -3 IS OVERPRICED",
+      "kind": "game",
+      "topic": null,
+      "format": "trap",
+      "writer": "ai",
+      "vo": "Casual money loves the Bills. That's the overpriced side. Eleven and two versus eleven and two. Opened Bills minus three and a half. Bills moneyline is minus one seventy-eight. That needs sixty-four percent. ESPN's model says sixty point three. DraftKings wants minus one-twenty on Bills minus three. FanDuel has minus three and a half at even money. Would you pay extra to lay the three?",
+      "voice": "am_puck",
+      "theme": "gold",
+      "media_id": "18039515468886812",
+      "permalink": "https://www.instagram.com/reel/DhJufYWsKBU/",
+      "audio": "Avengers: Doomsday Theme \u2014 Vagda Music",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -999,21 +1018,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-18"
+    "last_ok": "2026-12-19"
   },
   "lines": {
-    "CFB-401874412": [
-      {
-        "t": "2026-12-14T01:10+00:00",
-        "home_spread": 2.5
-      }
-    ],
-    "NFL-401873123": [
-      {
-        "t": "2026-12-15T01:10+00:00",
-        "home_spread": -5.5
-      }
-    ],
     "NBA-401910129": [
       {
         "t": "2026-12-17T01:10+00:00",
@@ -1024,6 +1031,12 @@
       {
         "t": "2026-12-18T01:11+00:00",
         "home_spread": 1.75
+      }
+    ],
+    "NFL-401873126": [
+      {
+        "t": "2026-12-20T01:17+00:00",
+        "home_spread": -3.25
       }
     ]
   }
