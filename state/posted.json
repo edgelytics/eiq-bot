@@ -38,7 +38,8 @@
     "NFL-401873123": "2026-12-14",
     "NBA-401910129": "2026-12-16",
     "CFB-401874405": "2026-12-17",
-    "NFL-401873126": "2026-12-19"
+    "NFL-401873126": "2026-12-19",
+    "NFL-401873138": "2026-12-20"
   },
   "posts": [
     {
@@ -915,6 +916,24 @@
       "audio": "Avengers: Doomsday Theme \u2014 Vagda Music",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "primetime",
+      "game": "NFL-401873138",
+      "hook": "66% TO BREAK EVEN",
+      "kind": "game",
+      "topic": null,
+      "format": "math",
+      "writer": "ai",
+      "vo": "You need sixty-six percent just to break even on Minnesota. Vikings are minus one ninety-four. Risk one ninety-four to win one hundred. That's sixty-six percent. ESPN's model says fifty and a half. A fifteen point gap. Lions plus one sixty-three is thirty-eight percent. Together: one-oh-four. That extra four is the book's cut. Would you pay minus one ninety-four for this one?",
+      "voice": "af_bella",
+      "theme": "eiq",
+      "media_id": "18107942423564120",
+      "permalink": "https://www.instagram.com/reel/DhMTSOqp-LJ/",
+      "audio": "Avengers: Doomsday Theme \u2014 Vagda Music",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1018,7 +1037,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-19"
+    "last_ok": "2026-12-20"
   },
   "lines": {
     "NBA-401910129": [
@@ -1037,6 +1056,12 @@
       {
         "t": "2026-12-20T01:17+00:00",
         "home_spread": -3.25
+      }
+    ],
+    "NFL-401873138": [
+      {
+        "t": "2026-12-21T01:10+00:00",
+        "home_spread": -3.5
       }
     ]
   }
