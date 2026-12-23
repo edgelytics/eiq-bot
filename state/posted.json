@@ -34,7 +34,7 @@
     "NBA-401937080": "2026-12-08",
     "NFL-401873109": "2026-12-10",
     "NFL-401873122": "2026-12-11",
-    "CFB-401874412": "2026-12-13",
+    "CFB-401874412": "2026-12-22",
     "NFL-401873123": "2026-12-14",
     "NBA-401910129": "2026-12-16",
     "CFB-401874405": "2026-12-17",
@@ -952,6 +952,24 @@
       "audio": "Avengers: Doomsday Theme \u2014 Vagda Music",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "primetime",
+      "game": "CFB-401874412",
+      "hook": "4.5-POINT SWING. ZERO NEWS.",
+      "kind": "game",
+      "topic": null,
+      "format": "report",
+      "writer": "ai",
+      "vo": "Louisiana moved four and a half points. No news explains it. ESPN's newest story covers fifth-year eligibility. Not Louisiana. Not Jax State. Jax State opened favored by one and a half. Now Louisiana's laying three. At minus one sixty-two, Louisiana needs sixty-two percent. ESPN's model says fifty-three. That's a nine-point gap. Information, or a popularity tax? Real read or overreaction? Louisian",
+      "voice": "am_onyx",
+      "theme": "heat",
+      "media_id": "18168964747495932",
+      "permalink": "https://www.instagram.com/reel/DhRc4CbhGFM/",
+      "audio": "Avengers: Doomsday Theme \u2014 Vagda Music",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1055,15 +1073,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-21"
+    "last_ok": "2026-12-22"
   },
   "lines": {
-    "NBA-401910129": [
-      {
-        "t": "2026-12-17T01:10+00:00",
-        "home_spread": 0.5
-      }
-    ],
     "CFB-401874405": [
       {
         "t": "2026-12-18T01:11+00:00",
@@ -1080,6 +1092,12 @@
       {
         "t": "2026-12-21T01:10+00:00",
         "home_spread": -3.5
+      }
+    ],
+    "CFB-401874412": [
+      {
+        "t": "2026-12-23T01:10+00:00",
+        "home_spread": 2.75
       }
     ]
   }
