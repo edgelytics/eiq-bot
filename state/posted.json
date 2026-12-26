@@ -40,7 +40,8 @@
     "CFB-401874405": "2026-12-17",
     "NFL-401873126": "2026-12-19",
     "NFL-401873138": "2026-12-20",
-    "NBA-401910184": "2026-12-23"
+    "NBA-401910184": "2026-12-23",
+    "NBA-401909101": "2026-12-25"
   },
   "posts": [
     {
@@ -1007,6 +1008,24 @@
       "audio": "Right Now \u2014 Megan Thee Stallion",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "primetime",
+      "game": "NBA-401909101",
+      "hook": "DENVER -4.5 IS TOO MUCH",
+      "kind": "game",
+      "topic": null,
+      "format": "take",
+      "writer": "ai",
+      "vo": "I'm not laying four and a half with Denver. Nuggets at Warriors. Opened minus two and a half. Now minus four and a half. Both teams have four players out. Butler and Green. DeRozan and Hachimura. So why two extra points? BetRivers has Golden State plus five and a half. Everyone else, four and a half. Shop it. Does Denver cover? Tell me why I'm wrong.",
+      "voice": "am_puck",
+      "theme": "eiq",
+      "media_id": "18005201514020587",
+      "permalink": "https://www.instagram.com/reel/DhZLQWahug5/",
+      "audio": "Twin Nem (feat. Lil Durk) \u2014 King Von",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1110,21 +1129,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-24"
+    "last_ok": "2026-12-25"
   },
   "lines": {
-    "NFL-401873126": [
-      {
-        "t": "2026-12-20T01:17+00:00",
-        "home_spread": -3.25
-      }
-    ],
-    "NFL-401873138": [
-      {
-        "t": "2026-12-21T01:10+00:00",
-        "home_spread": -3.5
-      }
-    ],
     "CFB-401874412": [
       {
         "t": "2026-12-23T01:10+00:00",
@@ -1135,6 +1142,12 @@
       {
         "t": "2026-12-24T01:10+00:00",
         "home_spread": -3.5
+      }
+    ],
+    "NBA-401909101": [
+      {
+        "t": "2026-12-26T01:10+00:00",
+        "home_spread": 4.5
       }
     ]
   }
