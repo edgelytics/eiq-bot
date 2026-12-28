@@ -1045,6 +1045,24 @@
       "audio": "Twin Nem (feat. Lil Durk) \u2014 King Von",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "primetime",
+      "game": "explainer-readodds",
+      "hook": "WHAT +150 MEANS",
+      "kind": "explainer",
+      "topic": "readodds",
+      "format": null,
+      "writer": null,
+      "vo": "Plus one-fifty, minus one-fifty. Here's what those numbers actually mean. Plus one-fifty: bet a hundred to win one-fifty. Minus one-fifty: bet one-fifty to win a hundred. Plus is the underdog, minus is the favorite. Every price is really a probability. Plus one-fifty implies forty percent. Minus one-fifty implies sixty. You only have an edge when you think the real chance is higher than the price ",
+      "voice": "am_fenrir",
+      "theme": "heat",
+      "media_id": "18352852147287687",
+      "permalink": "https://www.instagram.com/reel/DheU4gAoP7F/",
+      "audio": "Twin Nem (feat. Lil Durk) \u2014 King Von",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1148,7 +1166,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-26"
+    "last_ok": "2026-12-27"
   },
   "lines": {
     "CFB-401874412": [
