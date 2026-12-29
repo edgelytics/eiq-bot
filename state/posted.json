@@ -42,7 +42,8 @@
     "NFL-401873138": "2026-12-20",
     "NBA-401910184": "2026-12-23",
     "NBA-401909101": "2026-12-25",
-    "NFL-401873153": "2026-12-26"
+    "NFL-401873153": "2026-12-26",
+    "NFL-401873155": "2026-12-28"
   },
   "posts": [
     {
@@ -1063,6 +1064,24 @@
       "audio": "Twin Nem (feat. Lil Durk) \u2014 King Von",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "primetime",
+      "game": "NFL-401873155",
+      "hook": "78% JUST TO BREAK EVEN",
+      "kind": "game",
+      "topic": null,
+      "format": "math",
+      "writer": "ai",
+      "vo": "You need seventy-eight percent just to break even on Detroit. Lions are minus three fifty-nine. ESPN's model says seventy-five percent. The price demands seventy-eight. Giants at plus two eighty-eight imply twenty-six percent. Both sides total one-oh-four. The extra four is the book's cut. It opened minus two forty-five. That was seventy-one percent. Is seventy-eight percent worth it for Detroit? ",
+      "voice": "am_onyx",
+      "theme": "clean",
+      "media_id": "17923289394494685",
+      "permalink": "https://www.instagram.com/reel/Dhg5pJJRHkC/",
+      "audio": "Twin Nem (feat. Lil Durk) \u2014 King Von",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1166,21 +1185,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-27"
+    "last_ok": "2026-12-28"
   },
   "lines": {
-    "CFB-401874412": [
-      {
-        "t": "2026-12-23T01:10+00:00",
-        "home_spread": 2.75
-      }
-    ],
-    "NBA-401910184": [
-      {
-        "t": "2026-12-24T01:10+00:00",
-        "home_spread": -3.5
-      }
-    ],
     "NBA-401909101": [
       {
         "t": "2026-12-26T01:10+00:00",
@@ -1191,6 +1198,12 @@
       {
         "t": "2026-12-27T01:10+00:00",
         "home_spread": 2.5
+      }
+    ],
+    "NFL-401873155": [
+      {
+        "t": "2026-12-29T01:11+00:00",
+        "home_spread": -7.0
       }
     ]
   }
