@@ -43,7 +43,8 @@
     "NBA-401910184": "2026-12-23",
     "NBA-401909101": "2026-12-25",
     "NFL-401873153": "2026-12-26",
-    "NFL-401873155": "2026-12-28"
+    "NFL-401873155": "2026-12-28",
+    "NBA-401910219": "2026-12-29"
   },
   "posts": [
     {
@@ -1082,6 +1083,24 @@
       "audio": "Twin Nem (feat. Lil Durk) \u2014 King Von",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "primetime",
+      "game": "NBA-401910219",
+      "hook": "ROCKETS NOW COST TWO POINTS MORE",
+      "kind": "game",
+      "topic": null,
+      "format": "report",
+      "writer": "ai",
+      "vo": "Backing the Rockets just got two points more expensive. ESPN says Jaylen Brown is out for Philly. Star news moves lines. Only Lakers guard Cameron Carr is out here. Houston still moved from minus one and a half to minus three and a half. Minus one-forty-eight needs sixty percent. ESPN's model says sixty-one. Fair price, not a bargain. Houston minus three and a half: fair or overreaction?",
+      "voice": "af_heart",
+      "theme": "gold",
+      "media_id": "17940067122141635",
+      "permalink": "https://www.instagram.com/reel/DhjecIONTs8/",
+      "audio": "Geeked \u2014 West Coast 4 Life",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1185,7 +1204,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-28"
+    "last_ok": "2026-12-29"
   },
   "lines": {
     "NBA-401909101": [
@@ -1204,6 +1223,12 @@
       {
         "t": "2026-12-29T01:11+00:00",
         "home_spread": -7.0
+      }
+    ],
+    "NBA-401910219": [
+      {
+        "t": "2026-12-30T01:10+00:00",
+        "home_spread": 3.5
       }
     ]
   }
