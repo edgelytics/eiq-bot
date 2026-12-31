@@ -1101,6 +1101,24 @@
       "audio": "Geeked \u2014 West Coast 4 Life",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "primetime",
+      "game": "explainer-vig",
+      "hook": "THE HIDDEN FEE",
+      "kind": "explainer",
+      "topic": "vig",
+      "format": null,
+      "writer": null,
+      "vo": "Every bet you make has a hidden fee. It's called the vig. Minus one-ten on both sides means each side implies fifty-two point four percent. Add them up: one oh four point eight. That extra is the book's cut, about four and a half percent. So at minus one-ten, you have to win fifty-two point four percent of your bets just to break even. The fix: shop for minus one-oh-five or better. Lower juice mea",
+      "voice": "am_michael",
+      "theme": "eiq",
+      "media_id": "18163686229450890",
+      "permalink": "https://www.instagram.com/reel/DhmDPA4MHPo/",
+      "audio": "Geeked \u2014 West Coast 4 Life",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1204,7 +1222,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-29"
+    "last_ok": "2026-12-30"
   },
   "lines": {
     "NBA-401909101": [
