@@ -44,7 +44,8 @@
     "NBA-401909101": "2026-12-25",
     "NFL-401873153": "2026-12-26",
     "NFL-401873155": "2026-12-28",
-    "NBA-401910219": "2026-12-29"
+    "NBA-401910219": "2026-12-29",
+    "NFL-401873156": "2026-12-31"
   },
   "posts": [
     {
@@ -1119,6 +1120,24 @@
       "audio": "Geeked \u2014 West Coast 4 Life",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "primetime",
+      "game": "NFL-401873156",
+      "hook": "ONE SAFETY ISN'T TEN POINTS",
+      "kind": "game",
+      "topic": null,
+      "format": "injury",
+      "writer": "ai",
+      "vo": "Kyle Hamilton being out doesn't explain a ten-point move. Bengals opened minus one and a half. Tonight they're around minus eleven. Hamilton and Marlon Humphrey are out. Real loss. But Cincinnati's missing Dax Hill and three linemen too. DraftKings and FanDuel have ten and a half. BetMGM and BetRivers, eleven. Shop it. Which side is the trap, Ravens plus eleven or Bengals?",
+      "voice": "am_puck",
+      "theme": "neon",
+      "media_id": "18125088638064812",
+      "permalink": "https://www.instagram.com/reel/DhooDWaPBQN/",
+      "audio": "Get Ready for 2027 \u2014 SVBenz",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1222,21 +1241,9 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-30"
+    "last_ok": "2026-12-31"
   },
   "lines": {
-    "NBA-401909101": [
-      {
-        "t": "2026-12-26T01:10+00:00",
-        "home_spread": 4.5
-      }
-    ],
-    "NFL-401873153": [
-      {
-        "t": "2026-12-27T01:10+00:00",
-        "home_spread": 2.5
-      }
-    ],
     "NFL-401873155": [
       {
         "t": "2026-12-29T01:11+00:00",
@@ -1247,6 +1254,12 @@
       {
         "t": "2026-12-30T01:10+00:00",
         "home_spread": 3.5
+      }
+    ],
+    "NFL-401873156": [
+      {
+        "t": "2027-01-01T01:10+00:00",
+        "home_spread": -10.75
       }
     ]
   }
