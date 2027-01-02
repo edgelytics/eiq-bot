@@ -45,7 +45,8 @@
     "NFL-401873153": "2026-12-26",
     "NFL-401873155": "2026-12-28",
     "NBA-401910219": "2026-12-29",
-    "NFL-401873156": "2026-12-31"
+    "NFL-401873156": "2026-12-31",
+    "CFB-401874432": "2027-01-01"
   },
   "posts": [
     {
@@ -1138,6 +1139,24 @@
       "audio": "Get Ready for 2027 \u2014 SVBenz",
       "audio_type": "MUSIC",
       "music_attached": true
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "primetime",
+      "game": "CFB-401874432",
+      "hook": "WISCONSIN IS OVERPRICED",
+      "kind": "game",
+      "topic": null,
+      "format": "take",
+      "writer": "ai",
+      "vo": "Wisconsin is overpriced at plus one-oh-five. Oklahoma-Wisconsin is tomorrow. Oklahoma opened minus five and a half. Now it's minus one and a half. Plus one-oh-five means Wisconsin must win about forty-nine percent. ESPN's model says forty. Oklahoma at minus one twenty-five needs fifty-six percent. ESPN gives them almost sixty. Think Wisconsin is the right side? Tell me why I'm wrong in the comment",
+      "voice": "af_bella",
+      "theme": "heat",
+      "media_id": "18209115988329650",
+      "permalink": "https://www.instagram.com/reel/DhrM055hLHv/",
+      "audio": "One of One \u2014 Tee Grizzley",
+      "audio_type": "MUSIC",
+      "music_attached": true
     }
   ],
   "broll_used": [
@@ -1241,7 +1260,7 @@
     "fails": 0,
     "last_fail": "2026-11-18",
     "tried_url": true,
-    "last_ok": "2026-12-31"
+    "last_ok": "2027-01-01"
   },
   "lines": {
     "NFL-401873155": [
@@ -1260,6 +1279,12 @@
       {
         "t": "2027-01-01T01:10+00:00",
         "home_spread": -10.75
+      }
+    ],
+    "CFB-401874432": [
+      {
+        "t": "2027-01-02T01:10+00:00",
+        "home_spread": 1.5
       }
     ]
   }
